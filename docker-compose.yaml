@@ -1,0 +1,10 @@
+version: "3"
+services:
+  hub:
+    image: rest-assured-apis:latest
+    restart: always
+    environment:
+      - TESTSUITE=${TESTSUITE}
+    volumes:
+      - /Users/sritaj/TechnicalKnowHow/Assesment/testResults:/usr/share/tag/test-output
+      - /Users/sritaj/TechnicalKnowHow/Assesment/testResults:/usr/share/tag/test-reports/
